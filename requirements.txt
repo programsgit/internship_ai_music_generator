@@ -1,0 +1,9 @@
+﻿streamlit
+torch
+torchaudio
+transformers
+soundfile
+scipy
+numpy
+matplotlib
+librosa
